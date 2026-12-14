@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Taicheng Relaxing Spa | Professional Massage in Phoenix, AZ</title>
-  <meta name="description" content="Taicheng Relaxing Spa offers professional massage, reflexology, Thai massage, Swedish massage, couples massage, four-hand massage, and chair massage in Phoenix, AZ." />
+  <meta name="description" content="Taicheng Relaxing Spa offers foot reflexology, reflexology combo, Swedish, deep tissue, Thai, Lomi Lomi, chair and head massage in Phoenix, AZ. Call for couples and four-hand massage availability." />
 
   <script
     id="anywhere_book_now_script"
@@ -561,6 +561,46 @@
 
     .price-row strong {
       color: var(--brand-dark);
+      flex-shrink: 0;
+      white-space: nowrap;
+    }
+
+    .price-detail {
+      display: block;
+      margin-top: 4px;
+      color: var(--muted);
+      font-size: 0.84rem;
+      line-height: 1.4;
+    }
+
+    .carousel--still img {
+      opacity: 1;
+      animation: none;
+      transform: none;
+    }
+
+    .service-placeholder {
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      text-align: center;
+      background:
+        radial-gradient(circle at 25% 25%, rgba(255,255,255,0.8), transparent 52%),
+        linear-gradient(135deg, var(--bg-soft), #e3b49b);
+      color: var(--brand-dark);
+    }
+
+    .service-placeholder span {
+      font-size: 1.75rem;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+    }
+
+    .price-inquiry a {
+      color: var(--brand-dark);
+      font-weight: 800;
+      text-decoration: underline;
+      text-underline-offset: 3px;
     }
 
     .addon {
@@ -998,7 +1038,7 @@
 
     <div class="floating-card parallax reveal" style="--speed: -0.035px;">
       <strong>Pain Relief & Healthful Comfort</strong>
-      <span>Foot reflexology, Swedish massage, Thai massage, Lomi Lomi, couples massage, four-hand massage, and chair massage.</span>
+      <span>Foot reflexology, reflexology combo, Swedish massage, deep tissue massage, Thai massage, Lomi Lomi, chair massage, and head massage.</span>
     </div>
   </header>
 
@@ -1049,12 +1089,12 @@
             <div class="section-kicker">Services & Pricing</div>
             <h2 class="section-title">Massage services for real relief.</h2>
             <p class="section-copy">
-              Choose a focused foot reflexology session, a full-body massage, a couples experience,
-              or a quick chair massage for targeted relief during a busy day.
+              Choose foot reflexology, a reflexology combo, Swedish, deep tissue, Thai, Lomi Lomi,
+              chair massage, or head massage for a relaxing experience tailored to your needs.
             </p>
           </div>
           <div class="services-note">
-            Deep tissue and hot stone upgrades are available for select services. Prices are based on the posted in-store menu and updated service information.
+            Prices are based on our updated in-store menu. A deep tissue upgrade is available for reflexology combo massage for an additional $10. Please call to confirm availability and pricing for couples and four-hand massage.
           </div>
         </div>
 
@@ -1069,7 +1109,8 @@
               <h3>Foot Reflexology Massage</h3>
               <p>Feet and legs only. Ideal for tired feet, leg fatigue, standing jobs, travel tension, and anyone who wants focused lower-body relief.</p>
               <div class="price-list">
-                <div class="price-row"><span>30 Minutes</span><strong>$30</strong></div>
+                <div class="price-row"><span>30 Minutes</span><strong>$35</strong></div>
+                <div class="price-row"><span>60 Minutes</span><strong>$60</strong></div>
               </div>
             </div>
           </article>
@@ -1084,11 +1125,20 @@
               <h3>Reflexology Combo Massage</h3>
               <p>Head to toe; foot reflexology plus body massage. A balanced option for guests who want full relaxation with focused foot relief.</p>
               <div class="price-list">
-                <div class="price-row"><span>60 Minutes</span><strong>$50</strong></div>
-                <div class="price-row"><span>90 Minutes</span><strong>$80</strong></div>
+                <div class="price-row">
+                  <span>60 Minutes - Option 1<small class="price-detail">Foot Reflexology 45 min + Body Massage 15 min</small></span>
+                  <strong>$50</strong>
+                </div>
+                <div class="price-row">
+                  <span>60 Minutes - Option 2<small class="price-detail">Foot Reflexology 30 min + Body Massage 30 min</small></span>
+                  <strong>$70</strong>
+                </div>
+                <div class="price-row">
+                  <span>90 Minutes<small class="price-detail">Foot Reflexology 45 min + Body Massage 45 min</small></span>
+                  <strong>$100</strong>
+                </div>
               </div>
-              <span class="addon">Deep tissue plus: +$10</span>
-              <span class="addon">Hot stone: +$10</span>
+              <span class="addon">Deep tissue massage upgrade: +$10</span>
             </div>
           </article>
 
@@ -1102,12 +1152,25 @@
               <h3>Swedish Massage</h3>
               <p>Back, neck, shoulders, arms, and legs; no feet. Great for office tension, shoulder stiffness, lower-back discomfort, and daily stress.</p>
               <div class="price-list">
-                <div class="price-row"><span>30 Minutes</span><strong>$40</strong></div>
+                <div class="price-row"><span>45 Minutes</span><strong>$60</strong></div>
                 <div class="price-row"><span>60 Minutes</span><strong>$70</strong></div>
                 <div class="price-row"><span>90 Minutes</span><strong>$100</strong></div>
               </div>
-              <span class="addon">Deep tissue massage plus: +$10</span>
-              <span class="addon">Hot stone: +$10</span>
+            </div>
+          </article>
+
+          <article class="service-card reveal parallax" style="--speed: 0.016px;">
+            <div class="carousel carousel--still">
+              <img src="https://i.pinimg.com/736x/4c/2b/cb/4c2bcb39fbc7189277e8e505c2e1bc8f.jpg" alt="Back and shoulder massage illustration" />
+            </div>
+            <div class="service-body">
+              <h3>Deep Tissue Massage</h3>
+              <p>Focused, firm pressure designed to ease muscle tension and promote relaxation.</p>
+              <div class="price-list">
+                <div class="price-row"><span>30 Minutes</span><strong>$50</strong></div>
+                <div class="price-row"><span>60 Minutes</span><strong>$80</strong></div>
+                <div class="price-row"><span>90 Minutes</span><strong>$110</strong></div>
+              </div>
             </div>
           </article>
 
@@ -1120,14 +1183,12 @@
             </div>
             <div class="service-body">
               <h3>Thai Massage</h3>
-              <p>Deep relaxation with stretching and pressure techniques to relieve tension and restore vitality.</p>
+              <p>Reverse joint stretching and pressure techniques for relaxation and flexibility.</p>
               <div class="price-list">
                 <div class="price-row"><span>30 Minutes</span><strong>$50</strong></div>
-                <div class="price-row"><span>60 Minutes</span><strong>$70</strong></div>
-                <div class="price-row"><span>90 Minutes</span><strong>$100</strong></div>
+                <div class="price-row"><span>60 Minutes</span><strong>$80</strong></div>
+                <div class="price-row"><span>90 Minutes</span><strong>$120</strong></div>
               </div>
-              <span class="addon">Deep tissue plus: +$10</span>
-              <span class="addon">Hot stone: +$10</span>
             </div>
           </article>
 
@@ -1139,11 +1200,11 @@
             </div>
             <div class="service-body">
               <h3>Lomi Lomi Massage</h3>
-              <p>A soothing full-body massage option for deep relaxation, stress relief, and a smooth, comforting sense of renewal.</p>
+              <p>A gentle-touch massage for relaxation, stress relief, and a smooth, comforting sense of renewal.</p>
               <div class="price-list">
                 <div class="price-row"><span>30 Minutes</span><strong>$50</strong></div>
-                <div class="price-row"><span>60 Minutes</span><strong>$70</strong></div>
-                <div class="price-row"><span>90 Minutes</span><strong>$100</strong></div>
+                <div class="price-row"><span>60 Minutes</span><strong>$80</strong></div>
+                <div class="price-row"><span>90 Minutes</span><strong>$120</strong></div>
               </div>
             </div>
           </article>
@@ -1158,11 +1219,24 @@
               <h3>Chair Massage</h3>
               <p>Fast, convenient relief for neck, shoulders, and back. Perfect for a lunch break, quick reset, or targeted upper-body tension.</p>
               <div class="price-list">
-                <div class="price-row"><span>30 Minutes</span><strong>$35</strong></div>
-                <div class="price-row"><span>60 Minutes</span><strong>$70</strong></div>
+                <div class="price-row"><span>20 Minutes</span><strong>$30</strong></div>
+                <div class="price-row"><span>30 Minutes</span><strong>$40</strong></div>
+                <div class="price-row"><span>60 Minutes</span><strong>$80</strong></div>
               </div>
-              <span class="addon">Hot stone: +$10</span>
-              <span class="addon">Deep tissue plus: +$10</span>
+            </div>
+          </article>
+
+          <article class="service-card reveal parallax" style="--speed: 0.018px;">
+            <div class="carousel service-placeholder" aria-hidden="true">
+              <span>Head Massage</span>
+            </div>
+            <div class="service-body">
+              <h3>Head Massage</h3>
+              <p>A relaxing head massage that may help ease headaches and support better sleep quality.</p>
+              <div class="price-list">
+                <div class="price-row"><span>30 Minutes</span><strong>$60</strong></div>
+                <div class="price-row"><span>60 Minutes</span><strong>$110</strong></div>
+              </div>
             </div>
           </article>
 
@@ -1175,11 +1249,11 @@
             </div>
             <div class="service-body">
               <h3>Intimate Couples Massage</h3>
-              <div class="promo-line">💕 Couples Massage – Save $10 💕<br />Relax together, enjoy time together.</div>
+              <div class="promo-line">💕 Couples Massage 💕<br />Relax together, enjoy time together.</div>
               <p>A shared relaxation experience designed for couples who want to unwind side by side in a calm and comfortable setting.</p>
-              <div class="price-list">
-                <div class="price-row"><span>60 Minutes</span><strong>$140</strong></div>
-                <div class="price-row"><span>90 Minutes</span><strong>$200</strong></div>
+              <div class="price-inquiry">
+                <p>Please call to confirm availability and current pricing.</p>
+                <a href="tel:6023399766">Call 602-339-9766</a>
               </div>
             </div>
           </article>
@@ -1194,9 +1268,9 @@
               <h3>Four-Hand Massage</h3>
               <div class="promo-line">💆 Four-Hand Massage 💆<br />Two therapists, one deeply relaxing experience.</div>
               <p>Coordinated massage techniques for ultimate relaxation and stress relief, ideal for guests seeking a deeply immersive body-work session.</p>
-              <div class="price-list">
-                <div class="price-row"><span>60 Minutes</span><strong>$140</strong></div>
-                <div class="price-row"><span>90 Minutes</span><strong>$200</strong></div>
+              <div class="price-inquiry">
+                <p>Please call to confirm availability and current pricing.</p>
+                <a href="tel:6023399766">Call 602-339-9766</a>
               </div>
             </div>
           </article>
